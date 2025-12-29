@@ -1,0 +1,6 @@
+a=(input("Enter value of a"))
+print(type(a))
+b=int(input("Enter value of b"))
+print(type(b))
+c=int(input('Enter value of c'))
+print(type(c))
